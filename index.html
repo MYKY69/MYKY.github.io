@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark" style="scroll-behavior: smooth;">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>zivotopis</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+
+<body style="padding-top: 70px;" data-bs-spy="scroll" data-bs-target="#navbarSupportedContent" data-bs-offset="75"
+    tabindex="0">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"> <i class="fa-brands fa-dev fa-beat"></i></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse ms-auto" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#uvod">Úvod</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#kdo-jsem">Kdo jsem</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#co-delam">Co dělám</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#co-umim">Co umím</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Více
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="https://github.com/MYKY69/mykyosinstaller">MYKYOS
+                                        installer</a></li>
+                                <hr class="dropdown-divider">
+                                <li>
+                                    <h6 class="dropdown-header">Doporučené</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="https://wiki.gentoo.org/wiki/Handbook:AMD64"
+                                        target="_blank">Gentoo Install Wiki</a></li>
+                                <li><a class="dropdown-item" href="https://fmhy.net">FMHY</a></li>
+                                <li><a class="dropdown-item" href="https://spelec.cz/">Spelec</a></li>
+                                <li><a class="dropdown-item" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#exampleModal">??????????</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center ms-lg-3 mt-3 mt-lg-0">
+                        <!-- Dark Mode Toggle Button -->
+                        <button id="darkModeToggle" class="btn btn-outline-secondary me-3">
+                            <i class="fa-solid fa-sun"></i>
+                        </button>
+                        <!-- Contact Details -->
+                        <div class="text-secondary small border-start ps-3 border-secondary-subtle">
+                            <div class="text-nowrap"><i class="fa-solid fa-fw"></i> █████████████████████████</div>
+                            <div class="text-nowrap"><i class="fa-solid fa-fw"></i> Ahoj světe</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </nav>
+        <div id="carouselExample" class="carousel slide mb-4" style="border-radius: 12px; overflow: hidden;">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="ratio ratio-16x9">
+                        <img src="./img/PXL_20251204_190914463.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="ratio ratio-16x9">
+                        <img src="./img/PXL_20251204_203507534.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="ratio ratio-16x9">
+                        <img src="./img/PXL_20241226_212559224.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="ratio ratio-16x9">
+                        <img src="./img/PXL_20240524_153545094.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="ratio ratio-16x9">
+                        <img src="./img/PXL_20240913_095736965.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div id="uvod" class="card mb-4" style="scroll-margin-top: 80px;">
+            <div class="card-body">
+                <h2 class="card-title">Úvod</h2>
+                <p class="card-text">Vítejte na mé osobní stránce! Rád bych se s vámi podělil o to, kdo jsem, co mě baví a čemu se věnuji. Jsem nadšenec do technologií, který se neustále učí novým věcem a rád se dělí o své zkušenosti s ostatními. Tato stránka je místem, kde najdete informace o mně, mých projektech, dovednostech a zájmech. Pojďme se společně podívat na to, co dělám a co všechno umím. Pokud vás něco zaujme, neváhejte mě kontaktovat!</p>
+            </div>
+        </div>
+
+        <div id="kdo-jsem" class="card mb-4" style="scroll-margin-top: 80px;">
+            <div class="card-body">
+                <h2 class="card-title">Kdo jsem</h2>
+                <p class="card-text">Jmenuji se Petr a jsem studentem informačních technologií na █████. Kromě studia se aktivně pohybuji v open-source světě &ndash; jsem hrdým uživatelem <a href="https://archlinux.org/">Arch Linuxu</a> a zároveň správcem své vlastní linuxové distribuce <a href="https://github.com/MYKY69/mykyosinstaller">MykyOS</a>, kterou vyvíjím a udržuji na GitHubu. Vedle IT mám také vyučení v oboru <strong>elektrikář</strong>, což mi dává pevné základy pro práci s hardwarem, elektronikou i silnoproudými zařízeními. Jsem zvídavý člověk, který se nebojí výzev, rád experimentuje s novými technologiemi a neustále si rozšiřuje obzory.</p>
+            </div>
+        </div>
+
+        <div id="co-delam" class="card mb-4" style="scroll-margin-top: 80px;">
+            <div class="card-body">
+                <h2 class="card-title">Co dělám</h2>
+                <p class="card-text">Většinu svého času trávím prací s <strong>Linuxem</strong> &ndash; ať už jde o konfiguraci systému, správu serverů, psaní bash skriptů, nebo vývoj vlastních nástrojů a distribucí. Když je potřeba, rád si poradím i s <strong>Windows</strong> nebo <strong>macOS</strong>, ale mé srdce patří hlavně open-source ekosystému. Mimo to se věnuji opravám a vylepšování hardwaru i softwaru &ndash; od běžné údržby počítačů a notebooků až po výkonnostní tuning, kde se snažím z každého zařízení dostat maximum. Zajímám se také o síťové technologie a počítačovou bezpečnost.</p>
+            </div>
+        </div>
+
+        <div id="co-umim" class="card mb-4" style="scroll-margin-top: 80px; margin-bottom: 5vh !important;">
+            <div class="card-body">
+                <h2 class="card-title">Co umím</h2>
+                <p class="card-text">Mám bohaté zkušenosti s <strong>diagnostikou, opravami a vylepšováním</strong> jak hardwaru, tak softwaru. Umím pracovat s elektronikou (pájení, měření, zapojování obvodů), orientuji se v počítačových sítích a ovládám několik programovacích a skriptovacích jazyků (např. <strong>Python, Bash, HTML, CSS</strong>). Moje specializace je <strong>výkonnostní tuning</strong> &ndash; optimalizace systémů a komponent pro dosažení maximálního výkonu při zachování stability. Rád se učím novým věcem, a proto neustále rozšiřuji své dovednosti v oblasti IT, elektroniky a systémové administrace.</p>
+            </div>
+        </div>
+
+    </div>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">klíče pod zámkem</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.uncyclomedia.co/necyklopedie/cs/0/0f/Skrinkanaklice.jpg"
+                        class="animate__animated animate__bounce rounded img-fluid mx-auto d-block" alt="...">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Tiny script to handle the Dark Mode toggle -->
+    <script>
+        // 1. We grab the button we created in the navbar
+        const toggleButton = document.getElementById('darkModeToggle');
+        // 2. We grab the <html> tag, which is where Bootstrap looks for the 'data-bs-theme' attribute
+        const htmlElement = document.documentElement;
+
+        // 3. We listen for a 'click' on the button
+        toggleButton.addEventListener('click', () => {
+            // 4. If it's currently light mode, switch to dark mode (and change the icon to a sun)
+            if (htmlElement.getAttribute('data-bs-theme') === 'dark') {
+                htmlElement.setAttribute('data-bs-theme', 'light');
+                toggleButton.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            } else {
+                // 5. Otherwise, switch back to light mode (and change the icon to a moon)
+                htmlElement.setAttribute('data-bs-theme', 'dark');
+                toggleButton.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            }
+        });
+    </script>
+</body>
+
+</html>
